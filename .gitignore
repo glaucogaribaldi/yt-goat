@@ -1,0 +1,34 @@
+# Local credentials, tokens, and private channel configs — NEVER commit!
+.env
+.env.*
+!.env.example
+config/channels.local.json
+config/tokens/
+config/*.json
+!config/channels.example.json
+*client_secret*.json
+*token*.json
+*.key
+*.pem
+*.p12
+gsheet_sa_key.json
+credentials/
+
+# Local runtime exports, media & temporary outputs
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+thumbs/
+exports/
+catalog_*.json
+plan_*.json
+report_*.md
+memory/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
