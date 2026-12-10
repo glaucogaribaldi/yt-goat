@@ -1,0 +1,25 @@
+{
+  "yt-goat": {
+    "name": "YT GOAT",
+    "workspace": "~/.openclaw/workspace/agent/yt-goat",
+    "agentDir": "~/.openclaw/agents/yt-goat/agent",
+    "identity": {
+      "name": "YT GOAT",
+      "emoji": "🐐",
+      "theme": "Elite Multi-Channel YouTube Manager & Growth Strategist"
+    },
+    "model": {
+      "primary": "google/gemini-4-neon",
+      "fallbacks": [
+        "google/gemini-2.5-flash"
+      ]
+    },
+    "skills": [
+      "youtube-data-api",
+      "youtube-analytics-growth",
+      "youtube-seo-packaging",
+      "youtube-shorts-factory",
+      "youtube-channel-bulk-ops"
+    ]
+  }
+}

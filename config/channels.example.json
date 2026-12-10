@@ -1,0 +1,32 @@
+{
+  "owner": "Your Name",
+  "timezone": "UTC",
+  "cdp_url": "http://127.0.0.1:18801",
+  "gcp_project_id": "your-gcp-project-id",
+  "oauth_client_secret_file": "./config/client_secret.json",
+  "google_sheets_sa_key": "",
+  "approval_policy": {
+    "require_confirmation_single_schedule": true,
+    "require_confirmation_bulk_schedule": true,
+    "require_confirmation_live_metadata_edit": true,
+    "require_confirmation_publish_or_delete": true
+  },
+  "accounts": {
+    "primary": {
+      "email": "your-account@example.com",
+      "token_file": "./config/tokens/primary.json"
+    }
+  },
+  "channels": [
+    {
+      "account": "primary",
+      "name": "My Main Channel",
+      "handle": "@MyMainChannel",
+      "channel_id": "UCxxxxxxxxxxxxxxxxxxxxxx",
+      "role": "Owner",
+      "default_language": "en",
+      "sheet_id": "",
+      "notes": "Longform twice a week + 2 paired Shorts per upload"
+    }
+  ]
+}
